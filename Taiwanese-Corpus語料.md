@@ -44,7 +44,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 ### 猶未整理
 遮的語料攏猶未提供臺灣言語資料庫yaml格式，毋過大部份攏好處理。語料專案照處理方法排：
 * [台語文數位典藏資料庫](https://github.com/Taiwanese-Corpus/nmtl_dadwt)
-  * 純文字、臺灣言語工具分詞
+  * 純文字→臺灣言語工具分詞
 * [台語文語料庫蒐集及語料庫為本台語書面語音節詞頻統計](https://github.com/Taiwanese-Corpus/Ungian_2005_guliau-supin)
   * 純文字
 * [荷華文語類參](https://github.com/Taiwanese-Corpus/Schlegel-Gustave_1886_Nederlandsch-Chineesch-Woordenboek)
@@ -58,15 +58,15 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 * [台文/華文線頂辭典](https://github.com/Taiwanese-Corpus/Tinn-liong-ui_2000_taihoa-dictionary)
   * xls
 * [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
-  * 允言整理過的doc、json
+  * 允言整理過的doc→json
 * [臺語國校仔課本](https://github.com/Taiwanese-Corpus/kok4hau7-kho3pun2)
-  * 允言整理過的doc、json
+  * 允言整理過的doc→json
 * [新約聖經語料](https://github.com/Taiwanese-Corpus/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_tailwanese-bible)
-  * 允言整理過的doc、json
+  * 允言整理過的doc→json
 * [廈英大辭典](https://github.com/Taiwanese-Corpus/Carstairs-Douglas_1873_chinese-english-dictionary)
   * 未整理的doc
 * [台日大辭典台語譯本](https://github.com/Taiwanese-Corpus/Ogawa-Naoyoshi_1931-1932)
-  * sql
+  * sql→csv
 * [吳守禮《國臺對照活用辭典》電子化](https://github.com/Taiwanese-Corpus/koktai)
   * 專案內，有parser會當轉做jade格式
 * [猶未整理的語料](https://github.com/Taiwanese-Corpus/unclassified_corpus)
