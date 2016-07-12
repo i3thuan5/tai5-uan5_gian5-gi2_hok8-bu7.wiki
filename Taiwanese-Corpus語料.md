@@ -29,18 +29,21 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/moedict-data-tw
 
 ### [臺灣閩南語卡拉OK正字字表](https://github.com/Taiwanese-Corpus/moe_minkalaok)
   * pdf→純文字→臺灣言語資料庫yaml
+  * 臺語→臺語
 ```bash
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/moe_minkalaok/閩南語卡拉OK正字字表.yaml
 ```
 
 ### [iCorpus臺華平行新聞語料庫漢字臺羅版](https://github.com/Taiwanese-Corpus/icorpus_ka1_han3-ji7) 
   * 純文字→臺灣言語資料庫yaml
+  * 白話字→全漢全羅
 ```bash
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/icorpus_ka1_han3-ji7/臺華平行新聞語料庫.yaml
 ```
 
 ### [咱的字你敢捌－台語漢字](https://github.com/Taiwanese-Corpus/Linya-Huang_2014_taiwanesecharacters)
   * html→臺灣言語資料庫yaml
+  * 臺語→臺語
 ```bash
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_2014_taiwanesecharacters/咱的字你敢捌.yaml
 ```
@@ -49,6 +52,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 遮的語料攏猶未提供臺灣言語資料庫yaml格式，毋過大部份攏好處理。語料專案照處理方法排：
 * [台語文數位典藏資料庫](https://github.com/Taiwanese-Corpus/nmtl_dadwt)
   * 純文字→臺灣言語工具分詞
+  * 全漢全羅
 * [台語文語料庫蒐集及語料庫為本台語書面語音節詞頻統計](https://github.com/Taiwanese-Corpus/Ungian_2005_guliau-supin)
   * 純文字
 * [荷華文語類參](https://github.com/Taiwanese-Corpus/Schlegel-Gustave_1886_Nederlandsch-Chineesch-Woordenboek)
@@ -63,10 +67,13 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
   * xls
 * [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
   * 允言整理過的doc→json
+  * 全漢全羅
 * [臺語國校仔課本](https://github.com/Taiwanese-Corpus/kok4hau7-kho3pun2)
   * 允言整理過的doc→json
+  * 全漢全羅
 * [新約聖經語料](https://github.com/Taiwanese-Corpus/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_tailwanese-bible)
   * 允言整理過的doc→json
+  * 全漢全羅
 * [廈英大辭典](https://github.com/Taiwanese-Corpus/Carstairs-Douglas_1873_chinese-english-dictionary)
   * doc→csv
 * [台日大辭典台語譯本](https://github.com/Taiwanese-Corpus/Ogawa-Naoyoshi_1931-1932)
@@ -75,6 +82,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
   * 專案內，有parser會當轉做jade格式
 * [華台語文對譯](https://github.com/Taiwanese-Corpus/Ungian_hoatai-courses)
   * html+xls+pdf
+  * （華語→）臺語
 * [猶未整理的語料](https://github.com/Taiwanese-Corpus/unclassified_corpus)
   * csv、xls…
 * [網路語料](https://github.com/Taiwanese-Corpus/internet_corpus)
