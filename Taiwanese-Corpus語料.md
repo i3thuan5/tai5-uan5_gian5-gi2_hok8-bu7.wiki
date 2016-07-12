@@ -64,7 +64,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 * [新約聖經語料](https://github.com/Taiwanese-Corpus/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_tailwanese-bible)
   * 允言整理過的doc→json
 * [廈英大辭典](https://github.com/Taiwanese-Corpus/Carstairs-Douglas_1873_chinese-english-dictionary)
-  * 未整理的doc
+  * doc→json
 * [台日大辭典台語譯本](https://github.com/Taiwanese-Corpus/Ogawa-Naoyoshi_1931-1932)
   * sql→csv
 * [吳守禮《國臺對照活用辭典》電子化](https://github.com/Taiwanese-Corpus/koktai)
