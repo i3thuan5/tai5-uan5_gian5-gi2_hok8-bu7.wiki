@@ -69,6 +69,8 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
   * sql→csv
 * [吳守禮《國臺對照活用辭典》電子化](https://github.com/Taiwanese-Corpus/koktai)
   * 專案內，有parser會當轉做jade格式
+* [華台語文對譯](https://github.com/Taiwanese-Corpus/Ungian_hoatai-courses)
+  * html+xls+pdf
 * [猶未整理的語料](https://github.com/Taiwanese-Corpus/unclassified_corpus)
   * csv、xls…
 * [網路語料](https://github.com/Taiwanese-Corpus/internet_corpus)
