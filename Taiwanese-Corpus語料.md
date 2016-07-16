@@ -47,6 +47,18 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/icorpus_ka1_han
 ```bash
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_2014_taiwanesecharacters/咱的字你敢捌.yaml
 ```
+* [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
+  * 允言整理過的doc→json→臺灣言語資料庫yaml
+  * 全漢全羅
+  * `https://taiwanese-corpus.github.io/Ungian_2009_KIPsupin/教育部臺灣閩南語字詞頻調查工作.yaml`
+* [臺語國校仔課本](https://github.com/Taiwanese-Corpus/kok4hau7-kho3pun2)
+  * 允言整理過的doc→json→臺灣言語資料庫yaml
+  * 全漢全羅
+  * `https://taiwanese-corpus.github.io/kok4hau7-kho3pun2/臺語國校仔課本.yaml`
+* [新約聖經語料](https://github.com/Taiwanese-Corpus/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_taiwanese-bible)
+  * 允言整理過的doc→json→臺灣言語資料庫yaml
+  * 全漢全羅
+  * `https://Taiwanese-Corpus.github.io/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_taiwanese-bible/新約聖經語料.yaml`
 
 ### 猶未整理
 遮的語料攏猶未提供臺灣言語資料庫yaml格式，毋過大部份攏好處理。語料專案照處理方法排：
@@ -65,16 +77,6 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
   * xls
 * [台文/華文線頂辭典](https://github.com/Taiwanese-Corpus/Tinn-liong-ui_2000_taihoa-dictionary)
   * xls
-* [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
-  * 允言整理過的doc→json→臺灣言語資料庫yaml
-  * 全漢全羅
-* [臺語國校仔課本](https://github.com/Taiwanese-Corpus/kok4hau7-kho3pun2)
-  * 允言整理過的doc→json→臺灣言語資料庫yaml
-  * 全漢全羅
-  * `https://taiwanese-corpus.github.io/kok4hau7-kho3pun2/臺語國校仔課本.yaml`
-* [新約聖經語料](https://github.com/Taiwanese-Corpus/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_tailwanese-bible)
-  * 允言整理過的doc→json→臺灣言語資料庫yaml
-  * 全漢全羅
 * [廈英大辭典](https://github.com/Taiwanese-Corpus/Carstairs-Douglas_1873_chinese-english-dictionary)
   * doc→csv
 * [台日大辭典台語譯本](https://github.com/Taiwanese-Corpus/Ogawa-Naoyoshi_1931-1932)
