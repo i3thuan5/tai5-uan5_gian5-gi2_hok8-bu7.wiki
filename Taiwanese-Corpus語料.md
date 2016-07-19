@@ -60,7 +60,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 ### [台語文語料庫蒐集及語料庫為本台語書面語音節詞頻統計](https://github.com/Taiwanese-Corpus/Ungian_2005_guliau-supin)
   * 純文字→臺灣言語工具分詞
   * 201466筆文本資料
-  * `https://taiwanese-corpus.github.io/Ungian_2005_guliau-supin/%E5%8F%B0%E8%AA%9E%E6%96%87%E8%AA%9E%E6%96%99%E5%BA%AB%E8%92%90%E9%9B%86%E5%8F%8A%E8%AA%9E%E6%96%99%E5%BA%AB%E7%82%BA%E6%9C%AC%E5%8F%B0%E8%AA%9E%E6%9B%B8%E9%9D%A2%E8%AA%9E%E9%9F%B3%E7%AF%80%E8%A9%9E%E9%A0%BB%E7%B5%B1%E8%A8%88.yaml`
+  * `https://taiwanese-corpus.github.io/Ungian_2005_guliau-supin/台語文語料庫蒐集及語料庫為本台語書面語音節詞頻統計.yaml`
 
 ### [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
   * 允言整理過的doc→json→臺灣言語資料庫yaml
