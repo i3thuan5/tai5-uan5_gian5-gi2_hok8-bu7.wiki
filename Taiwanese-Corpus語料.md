@@ -13,6 +13,7 @@ https://Taiwanese-Corpus.github.io/moedict-data-twblg/轉到臺灣言語資料�
 https://Taiwanese-Corpus.github.io/moedict-data-twblg/轉到臺灣言語資料庫/資料/異用字.yaml \
 https://Taiwanese-Corpus.github.io/moe_minkalaok/閩南語卡拉OK正字字表.yaml \
 https://Taiwanese-Corpus.github.io/icorpus_ka1_han3-ji7/臺華平行新聞語料庫.yaml \
+https://taiwanese-corpus.github.io/nmtl_dadwt/台語文數位典藏資料庫.yaml \
 https://Taiwanese-Corpus.github.io/Linya-Huang_2014_taiwanesecharacters/咱的字你敢捌.yaml \
 https://taiwanese-corpus.github.io/Ungian_2009_KIPsupin/教育部臺灣閩南語字詞頻調查工作.yaml \
 https://taiwanese-corpus.github.io/kok4hau7-kho3pun2/臺語國校仔課本.yaml \
@@ -44,6 +45,11 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/moe_minkalaok/�
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/icorpus_ka1_han3-ji7/臺華平行新聞語料庫.yaml
 ```
 
+### [台語文數位典藏資料庫](https://github.com/Taiwanese-Corpus/nmtl_dadwt)
+  * 純文字→臺灣言語工具分詞→臺灣言語資料庫yaml
+  * 全漢全羅
+  * `https://taiwanese-corpus.github.io/nmtl_dadwt/%E5%8F%B0%E8%AA%9E%E6%96%87%E6%95%B8%E4%BD%8D%E5%85%B8%E8%97
+
 ### [咱的字你敢捌－台語漢字](https://github.com/Taiwanese-Corpus/Linya-Huang_2014_taiwanesecharacters)
   * html→臺灣言語資料庫yaml
   * 臺語→臺語
@@ -72,10 +78,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
   * `https://Taiwanese-Corpus.github.io/Pakhelke-1916_KoTan-1975_hiantaiekpun-2008_taiwanese-bible/新約聖經語料.yaml`
 
 ### 猶未整理
-遮的語料攏猶未提供臺灣言語資料庫yaml格式，毋過大部份攏好處理。語料專案照處理方法排：
-* [台語文數位典藏資料庫](https://github.com/Taiwanese-Corpus/nmtl_dadwt)
-  * 純文字→臺灣言語工具分詞
-  * 全漢全羅
+遮的語料攏猶未提供臺灣言語資料庫yaml格式，毋過大部份攏好處理。語料專案照處理方法排：%8F%E8%B3%87%E6%96%99%E5%BA%AB.yaml`
 * [荷華文語類參](https://github.com/Taiwanese-Corpus/Schlegel-Gustave_1886_Nederlandsch-Chineesch-Woordenboek)
   * xls
 * [厦荷詞典](https://github.com/Taiwanese-Corpus/J.-J.-C.-Francken_C.-F.-M.-de-Grijs_1882_Chineesch-Hollandsch_woordenboek-van-het-Emoi-dialekt)
