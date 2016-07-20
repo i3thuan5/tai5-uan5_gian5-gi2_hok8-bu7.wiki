@@ -48,6 +48,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/icorpus_ka1_han
 ### [台語文數位典藏資料庫](https://github.com/Taiwanese-Corpus/nmtl_dadwt)
   * 純文字→臺灣言語工具分詞→臺灣言語資料庫yaml
   * 全漢全羅
+  * 329476筆文本資料
   * `https://taiwanese-corpus.github.io/nmtl_dadwt/台語文數位典藏資料庫.yaml`
 
 ### [咱的字你敢捌－台語漢字](https://github.com/Taiwanese-Corpus/Linya-Huang_2014_taiwanesecharacters)
