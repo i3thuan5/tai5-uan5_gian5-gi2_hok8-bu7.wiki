@@ -115,6 +115,9 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/moedict-data-ha
 python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/hakka_elearning/臺灣客話詞彙資料庫語料.yaml
 ```
 
+### 猶未整理
+* [天光客語辭典](https://github.com/Taiwanese-Corpus/moedict-data-tiengong)
+
 ## 族語
 ### [族語E樂園](https://github.com/Taiwanese-Corpus/moedict-data-twblg/tree/gh-pages/%E8%BD%89%E5%88%B0%E8%87%BA%E7%81%A3%E8%A8%80%E8%AA%9E%E8%B3%87%E6%96%99%E5%BA%AB)
 ```bash
@@ -128,4 +131,5 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/amis-data/dict-
 
 ### 猶未整理
 * [Dictionnaire Amis-Français](https://github.com/Taiwanese-Corpus/amis-francais)
+* [蔡中涵委員阿美語字典](https://github.com/Taiwanese-Corpus/amis-safolu)
 * [噶哈巫語分類辭典](https://github.com/Taiwanese-Corpus/kaxabu-muwalak-misa-a-ahan-bizu)
