@@ -66,6 +66,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/Linya-Huang_201
 ### [教育部臺灣閩南語字詞頻調查工作](https://github.com/Taiwanese-Corpus/Ungian_2009_KIPsupin)
   * 允言整理過的doc→json→臺灣言語資料庫yaml
   * 全漢全羅
+  * 59558筆文本資料
   * `https://taiwanese-corpus.github.io/Ungian_2009_KIPsupin/教育部臺灣閩南語字詞頻調查工作.yaml`
 
 ### [臺語國校仔課本](https://github.com/Taiwanese-Corpus/kok4hau7-kho3pun2)
