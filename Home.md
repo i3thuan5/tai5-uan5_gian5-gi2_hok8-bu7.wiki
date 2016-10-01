@@ -7,7 +7,7 @@
 並使用[臺灣言語工具](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_kang1-ku7)的parse、模型訓練等功能。
 
 ## 文件目錄
-* [使用範例模型](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/wiki/%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B%E6%A8%A1%E5%9E%8B)
+* [快速說明](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/wiki/快速說明)
 * [安裝](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/wiki/%E5%AE%89%E8%A3%9D)
 * [Taiwanese Corpus語料](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/wiki/Taiwanese-Corpus%E8%AA%9E%E6%96%99)
 * [執行](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/wiki/%E5%9F%B7%E8%A1%8C)
@@ -21,4 +21,3 @@
   * 翻譯、語音辨識、語音合成等工具整合。
 * [臺灣言語平臺](https://github.com/sih4sing5hong5/tai5-uan5_gian5-gi2_phing5-thai5)。
   * 修改`臺灣言語資料庫`的網頁介面
-
