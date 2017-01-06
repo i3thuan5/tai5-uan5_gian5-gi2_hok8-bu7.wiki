@@ -130,6 +130,7 @@ python manage.py 匯入資料 https://Taiwanese-Corpus.github.io/amis-data/dict-
 ```
 
 ### 猶未整理
+* [原住民族語言線上詞典](http://e-dictionary.apc.gov.tw/Index.htm)
 * [Dictionnaire Amis-Français](https://github.com/Taiwanese-Corpus/amis-francais)
 * [蔡中涵委員阿美語字典](https://github.com/Taiwanese-Corpus/amis-safolu)
 * [噶哈巫語分類辭典](https://github.com/Taiwanese-Corpus/kaxabu-muwalak-misa-a-ahan-bizu)
