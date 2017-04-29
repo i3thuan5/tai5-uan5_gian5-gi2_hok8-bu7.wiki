@@ -1,4 +1,4 @@
-目前專案都放在[Taiwanese-Corpus](https://github.com/Taiwanese-Corpus)。
+目前語料都放在[Taiwanese-Corpus](https://github.com/Taiwanese-Corpus)，佮[匯入專案](https://github.com/sih4sing5hong5/hue7jip8)。
 
 各專案詳細內容請洽各專案README。
 
