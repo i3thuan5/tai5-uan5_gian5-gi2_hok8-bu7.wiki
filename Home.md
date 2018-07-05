@@ -1,5 +1,7 @@
-[![Build Status](https://travis-ci.org/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7.svg)](https://travis-ci.org/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7)
-[![Coverage Status](https://coveralls.io/repos/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7/badge.svg?branch=master&service=github)](https://coveralls.io/github/sih4sing5hong5/tai5-uan5_gian5-gi2_hok8-bu7?branch=master)
+[![PyPI version](https://badge.fury.io/py/tai5-uan5_gian5-gi2_hok8-bu7.svg)](https://badge.fury.io/py/tai5-uan5_gian5-gi2_hok8-bu7)
+[![Build Status](https://travis-ci.org/i3thuan5/tai5-uan5_gian5-gi2_hok8-bu7.svg?branch=master)](https://travis-ci.org/i3thuan5/tai5-uan5_gian5-gi2_hok8-bu7)
+[![Coverage Status](https://coveralls.io/repos/github/i3thuan5/tai5-uan5_gian5-gi2_hok8-bu7/badge.svg?branch=master)](https://coveralls.io/github/i3thuan5/tai5-uan5_gian5-gi2_hok8-bu7?branch=master)
+
 
 本專案提供一般人可以用臺灣母語的資訊技術，像是正規化翻譯、語音合成等Web-based服務，可以參考[網頁展示](http://xn--7zrr5mu7u.xn--v0qr21b.xn--kpry57d)，或是加入我們[hackpad](https://g0v.hackpad.com/f4rSgcFTIzz)的討論。
 
